@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Omar 👋
 
-<!--
-**602-maker/602-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
+- Passionate Developer
+- Learning Full Stack + AI
+- Interested in building scalable tech products
+- Future tech entrepreneur 🚀
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+- 💻 Python
+- 🔢 NumPy
+- ⚡ C++
+- 🌐 FastAPI
+
+---
+
+## 📚 Currently Learning
+- Advanced Backend Development
+- AI & Machine Learning
+- System Design
+
+---
+
+## 🎯 Goals
+- Build powerful real-world projects
+- Launch my own tech startup
+- Become financially independent through tech 💰
+
+---
+
+## 📫 Connect With Me
+Stay tuned — more projects coming soon!
